@@ -13,7 +13,7 @@ Authors@R: c(
     person("Lydia", "King", ,"l.king18@universityofgalway.ie",
       c("aut", "cre"), c(ORCID = "0000-0002-0696-9811")
     ),
-    person("Marcel", "Ramos", ,"marcel.ramos@roswellpark.org", "ctb")
+    person("Marcel", "Ramos", ,"marcel.ramos@sph.cuny.edu", "ctb")
   )
 License: MIT + file LICENSE
 Imports:
